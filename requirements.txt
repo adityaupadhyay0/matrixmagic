@@ -1,0 +1,8 @@
+numpy
+pytest
+cython
+numba
+memory_profiler
+matplotlib
+cupy-cuda12x
+scipy
